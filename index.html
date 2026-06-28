@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prism — Audio Visualizer</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="canvas-container">
+        <canvas id="three-canvas"></canvas>
+        <canvas id="viz-2d" aria-hidden="true"></canvas>
+        <div id="bg-image" aria-hidden="true"></div>
+        <div id="title-overlay">
+          <h1 id="viz-title">PRISM</h1>
+          <p id="viz-subtitle">audio visualizer</p>
+        </div>
+        <div id="drop-overlay">
+          <div class="drop-ring">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19V6l12-3v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="18" cy="15" r="3" />
+            </svg>
+          </div>
+          <div class="drop-hint">Drop an audio file to begin</div>
+        </div>
+      </div>
+
+      <aside id="settings-panel" class="settings-panel"></aside>
+
+      <footer id="controls" class="transport"></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
